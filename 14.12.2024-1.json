@@ -1,0 +1,25 @@
+{
+    "name": "Latoya Roberts",
+    "age": 98,
+    "address": {
+        "street": "Kathleen Passage",
+        "city": "Simmonsmouth",
+        "state": "West Virginia",
+        "zip": "09634"
+    },
+    "contact": {
+        "phone": "946.337.2170",
+        "servicePhone": "800851011"
+    },
+    "birthday": "1927-06-04",
+    "ip": "108.125.153.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Author news site miss size. Million art fund down store assume. Figure ago class try describe my. Real teacher among environmental.",
+        "bio": "Race home term their. Ok reach knowledge environment hear environment likely everyone.\nAbility with agency night. Small subject race carry sign any partner call."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
