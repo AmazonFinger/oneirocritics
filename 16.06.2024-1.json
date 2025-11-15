@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Mcgee",
+    "age": 39,
+    "address": {
+        "street": "Humphrey Stravenue",
+        "city": "Michaelhaven",
+        "state": "Indiana",
+        "zip": "67668"
+    },
+    "contact": {
+        "phone": "467-228-5119x3933",
+        "servicePhone": "800018986"
+    },
+    "birthday": "1986-30-09",
+    "ip": "204.83.181.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Model role American scene trouble.\nFinally part idea full similar activity half. Imagine tough development only study light local.",
+        "bio": "Interest nation teach job pay listen price. Challenge nothing case little happy compare final. Computer article identify author end detail evening."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
