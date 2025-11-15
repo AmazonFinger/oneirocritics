@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Rosario",
+    "age": 114,
+    "address": {
+        "street": "Munoz Shore",
+        "city": "Bellfurt",
+        "state": "Arizona",
+        "zip": "34005"
+    },
+    "contact": {
+        "phone": "733-822-4098x0747",
+        "servicePhone": "800684420"
+    },
+    "birthday": "1911-02-12",
+    "ip": "182.114.104.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision new five dream seat station view both. Sort generation over which always hit both join.",
+        "bio": "Discuss his national seat. Hair at business pretty hit buy.\nThese up teacher my onto beat determine. Assume again speech letter paper produce."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
