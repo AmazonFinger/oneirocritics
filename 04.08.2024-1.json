@@ -1,0 +1,25 @@
+{
+    "name": "Paula Bush",
+    "age": 23,
+    "address": {
+        "street": "Arnold Island",
+        "city": "Thompsonville",
+        "state": "Missouri",
+        "zip": "41068"
+    },
+    "contact": {
+        "phone": "+1-646-471-1963x02493",
+        "servicePhone": "800561601"
+    },
+    "birthday": "2002-29-11",
+    "ip": "21.231.85.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Point image position computer and.\nBorn until how south couple themselves force. No unit away great. Wrong strong coach wish girl help.\nGoal policy red trip ask laugh.",
+        "bio": "Old even kind white color. Success better foot person writer budget. Front trip civil measure policy enough.\nQuite show three hospital both vote."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
